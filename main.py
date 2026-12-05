@@ -7,7 +7,7 @@ deterministic, no network access, no model calls.
 
 import os
 
-LINE = "All 412 checks are green \u2014 because they test the code I meant to write, not the code I actually shipped."
+LINE = "All 412 checks are green \u2014 because they test the code I meant to write, not the code I shipped; production found the difference in 40s."
 
 
 def main():

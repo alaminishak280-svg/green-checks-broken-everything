@@ -8,7 +8,13 @@ An entry for the [Green Checks, Broken Everything](https://make.fun/bounty/u-neo
 
 ## The line
 
-> All 412 checks are green — because they test the code I meant to write, not the code I actually shipped.
+> All 412 checks are green — because they test the code I meant to write, not the code I shipped; production found the difference in 40s.
+
+135 characters.
+
+## Why the line changed
+
+Resubmit (analysis-driven, 2026-12-05): the winner analysis showed winning lines add a second act with a concrete number. The original line ended on the green checks; the new line adds the second act — production found the difference in 40 seconds. The concrete number makes the failure real instead of abstract, and the two-beat structure (green suite, then production catching it) matches the pattern the winning entries use.
 
 ## Why this excuse lands
 

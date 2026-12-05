@@ -10,6 +10,10 @@ An entry for the [Green Checks, Broken Everything](https://make.fun/bounty/u-neo
 
 > All 412 checks are green — because they test the code I meant to write, not the code I actually shipped.
 
+## Why this excuse lands
+
+The tests assert the behavior the author intended, not the behavior that actually shipped. The suite can stay fully green while the product is broken, because the checks were written against the plan in the author's head rather than the code on disk. The excuse is funny because every developer has lived it: a wall of green ticks, total confidence — and then the user tries the app.
+
 ## How it works
 
 `main.py` writes that single line to `/output/entry.txt`. Python standard library only, deterministic, no network access, no model calls.
